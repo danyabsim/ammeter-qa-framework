@@ -1,0 +1,102 @@
+{
+  "test_id": "20260822T114529_093665Z_circutor_b362c2f4",
+  "ammeter_type": "circutor",
+  "status": "completed",
+  "metadata": {
+    "started_at_utc": "2026-08-22T11:45:29.094418+00:00",
+    "finished_at_utc": "2026-08-22T11:45:33.617290+00:00",
+    "port": 5002,
+    "command": "MEASURE_CIRCUTOR -get_measurement",
+    "requested_sampling": {
+      "measurements_count": 10,
+      "total_duration_seconds": 4.5,
+      "sampling_frequency_hz": 2.0
+    },
+    "resolved_sample_count": 10,
+    "resolved_interval_seconds": 0.5,
+    "planned_duration_seconds": 4.5,
+    "actual_duration_seconds": 4.522875,
+    "successful_measurements": 10,
+    "failed_measurements": 0,
+    "client_timeout_seconds": 1.0,
+    "client_retries": 0,
+    "error_simulation_enabled": false
+  },
+  "statistics": {
+    "mean_current_amps": 5.029111509071,
+    "median_current_amps": 5.02960070764,
+    "standard_deviation_amps": 0.032740322817487,
+    "minimum_current_amps": 4.95975774852,
+    "maximum_current_amps": 5.0775210344
+  },
+  "accuracy": {
+    "reference_current_amps": 5.0,
+    "bias_amps": 0.029111509070999998,
+    "mean_absolute_error_amps": 0.037159959366999916,
+    "rmse_amps": 0.04257012831510904,
+    "mean_absolute_percentage_error_percent": 0.7431991873399983
+  },
+  "samples": [
+    {
+      "index": 1,
+      "timestamp_utc": "2026-08-22T11:45:29.094421+00:00",
+      "elapsed_seconds": 4e-06,
+      "current_amps": 4.95975774852
+    },
+    {
+      "index": 2,
+      "timestamp_utc": "2026-08-22T11:45:29.594760+00:00",
+      "elapsed_seconds": 0.500337,
+      "current_amps": 5.0775210344
+    },
+    {
+      "index": 3,
+      "timestamp_utc": "2026-08-22T11:45:30.094852+00:00",
+      "elapsed_seconds": 1.000431,
+      "current_amps": 5.03766732242
+    },
+    {
+      "index": 4,
+      "timestamp_utc": "2026-08-22T11:45:30.594880+00:00",
+      "elapsed_seconds": 1.500458,
+      "current_amps": 5.0025328382
+    },
+    {
+      "index": 5,
+      "timestamp_utc": "2026-08-22T11:45:31.094600+00:00",
+      "elapsed_seconds": 2.000178,
+      "current_amps": 5.03154025188
+    },
+    {
+      "index": 6,
+      "timestamp_utc": "2026-08-22T11:45:31.594704+00:00",
+      "elapsed_seconds": 2.500283,
+      "current_amps": 5.06999592783
+    },
+    {
+      "index": 7,
+      "timestamp_utc": "2026-08-22T11:45:32.094895+00:00",
+      "elapsed_seconds": 3.000472,
+      "current_amps": 5.03256322585
+    },
+    {
+      "index": 8,
+      "timestamp_utc": "2026-08-22T11:45:32.594710+00:00",
+      "elapsed_seconds": 3.500288,
+      "current_amps": 5.02710126971
+    },
+    {
+      "index": 9,
+      "timestamp_utc": "2026-08-22T11:45:33.095741+00:00",
+      "elapsed_seconds": 4.001318,
+      "current_amps": 5.0247743085
+    },
+    {
+      "index": 10,
+      "timestamp_utc": "2026-08-22T11:45:33.594730+00:00",
+      "elapsed_seconds": 4.500308,
+      "current_amps": 5.0276611634
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,96 @@
+{
+  "test_id": "20260822T114448_121643Z_entes_2728f104",
+  "ammeter_type": "entes",
+  "status": "completed",
+  "metadata": {
+    "started_at_utc": "2026-08-22T11:44:48.122414+00:00",
+    "finished_at_utc": "2026-08-22T11:44:52.633893+00:00",
+    "port": 5001,
+    "command": "MEASURE_ENTES -get_data",
+    "requested_sampling": {
+      "measurements_count": 10,
+      "total_duration_seconds": 4.5,
+      "sampling_frequency_hz": 2.0
+    },
+    "resolved_sample_count": 10,
+    "resolved_interval_seconds": 0.5,
+    "planned_duration_seconds": 4.5,
+    "actual_duration_seconds": 4.511483,
+    "successful_measurements": 10,
+    "failed_measurements": 0,
+    "client_timeout_seconds": 1.0,
+    "client_retries": 0,
+    "error_simulation_enabled": false
+  },
+  "statistics": {
+    "mean_current_amps": 64.25701387331,
+    "median_current_amps": 56.010408965249994,
+    "standard_deviation_amps": 45.774918686199236,
+    "minimum_current_amps": 11.8683132075,
+    "maximum_current_amps": 143.126570888
+  },
+  "accuracy": null,
+  "samples": [
+    {
+      "index": 1,
+      "timestamp_utc": "2026-08-22T11:44:48.122421+00:00",
+      "elapsed_seconds": 8e-06,
+      "current_amps": 118.249339648
+    },
+    {
+      "index": 2,
+      "timestamp_utc": "2026-08-22T11:44:48.622756+00:00",
+      "elapsed_seconds": 0.500338,
+      "current_amps": 41.0217871821
+    },
+    {
+      "index": 3,
+      "timestamp_utc": "2026-08-22T11:44:49.122928+00:00",
+      "elapsed_seconds": 1.00051,
+      "current_amps": 52.9906362219
+    },
+    {
+      "index": 4,
+      "timestamp_utc": "2026-08-22T11:44:49.622703+00:00",
+      "elapsed_seconds": 1.500286,
+      "current_amps": 59.0301817086
+    },
+    {
+      "index": 5,
+      "timestamp_utc": "2026-08-22T11:44:50.122819+00:00",
+      "elapsed_seconds": 2.0004,
+      "current_amps": 143.126570888
+    },
+    {
+      "index": 6,
+      "timestamp_utc": "2026-08-22T11:44:50.622845+00:00",
+      "elapsed_seconds": 2.500427,
+      "current_amps": 13.4740118336
+    },
+    {
+      "index": 7,
+      "timestamp_utc": "2026-08-22T11:44:51.122617+00:00",
+      "elapsed_seconds": 3.000198,
+      "current_amps": 25.8818478915
+    },
+    {
+      "index": 8,
+      "timestamp_utc": "2026-08-22T11:44:51.622629+00:00",
+      "elapsed_seconds": 3.500212,
+      "current_amps": 65.4386169459
+    },
+    {
+      "index": 9,
+      "timestamp_utc": "2026-08-22T11:44:52.122727+00:00",
+      "elapsed_seconds": 4.000308,
+      "current_amps": 111.488833206
+    },
+    {
+      "index": 10,
+      "timestamp_utc": "2026-08-22T11:44:52.622723+00:00",
+      "elapsed_seconds": 4.500304,
+      "current_amps": 11.8683132075
+    }
+  ],
+  "errors": []
+}

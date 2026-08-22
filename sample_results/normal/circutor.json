@@ -1,0 +1,96 @@
+{
+  "test_id": "20260822T114452_802235Z_circutor_b2abc84a",
+  "ammeter_type": "circutor",
+  "status": "completed",
+  "metadata": {
+    "started_at_utc": "2026-08-22T11:44:52.803536+00:00",
+    "finished_at_utc": "2026-08-22T11:44:57.321345+00:00",
+    "port": 5002,
+    "command": "MEASURE_CIRCUTOR -get_measurement",
+    "requested_sampling": {
+      "measurements_count": 10,
+      "total_duration_seconds": 4.5,
+      "sampling_frequency_hz": 2.0
+    },
+    "resolved_sample_count": 10,
+    "resolved_interval_seconds": 0.5,
+    "planned_duration_seconds": 4.5,
+    "actual_duration_seconds": 4.517812,
+    "successful_measurements": 10,
+    "failed_measurements": 0,
+    "client_timeout_seconds": 1.0,
+    "client_retries": 0,
+    "error_simulation_enabled": false
+  },
+  "statistics": {
+    "mean_current_amps": 0.02745536138832,
+    "median_current_amps": 0.02943213379005,
+    "standard_deviation_amps": 0.011393257674409197,
+    "minimum_current_amps": 0.0089108438629,
+    "maximum_current_amps": 0.047944782593
+  },
+  "accuracy": null,
+  "samples": [
+    {
+      "index": 1,
+      "timestamp_utc": "2026-08-22T11:44:52.803542+00:00",
+      "elapsed_seconds": 6e-06,
+      "current_amps": 0.030347201606
+    },
+    {
+      "index": 2,
+      "timestamp_utc": "2026-08-22T11:44:53.303677+00:00",
+      "elapsed_seconds": 0.500136,
+      "current_amps": 0.0285170659741
+    },
+    {
+      "index": 3,
+      "timestamp_utc": "2026-08-22T11:44:53.803679+00:00",
+      "elapsed_seconds": 1.000137,
+      "current_amps": 0.0354911531096
+    },
+    {
+      "index": 4,
+      "timestamp_utc": "2026-08-22T11:44:54.303959+00:00",
+      "elapsed_seconds": 1.500417,
+      "current_amps": 0.0089108438629
+    },
+    {
+      "index": 5,
+      "timestamp_utc": "2026-08-22T11:44:54.803842+00:00",
+      "elapsed_seconds": 2.0003,
+      "current_amps": 0.0126158972761
+    },
+    {
+      "index": 6,
+      "timestamp_utc": "2026-08-22T11:44:55.303758+00:00",
+      "elapsed_seconds": 2.500215,
+      "current_amps": 0.047944782593
+    },
+    {
+      "index": 7,
+      "timestamp_utc": "2026-08-22T11:44:55.803782+00:00",
+      "elapsed_seconds": 3.00024,
+      "current_amps": 0.0196072949174
+    },
+    {
+      "index": 8,
+      "timestamp_utc": "2026-08-22T11:44:56.303647+00:00",
+      "elapsed_seconds": 3.500105,
+      "current_amps": 0.0314994977375
+    },
+    {
+      "index": 9,
+      "timestamp_utc": "2026-08-22T11:44:56.803966+00:00",
+      "elapsed_seconds": 4.000421,
+      "current_amps": 0.026551678117
+    },
+    {
+      "index": 10,
+      "timestamp_utc": "2026-08-22T11:44:57.303798+00:00",
+      "elapsed_seconds": 4.500256,
+      "current_amps": 0.0330681986896
+    }
+  ],
+  "errors": []
+}

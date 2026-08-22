@@ -1,0 +1,99 @@
+{
+  "test_id": "20260822T114501_499803Z_greenlee_1a6b2576",
+  "ammeter_type": "greenlee",
+  "status": "completed_with_errors",
+  "metadata": {
+    "started_at_utc": "2026-08-22T11:45:01.502326+00:00",
+    "finished_at_utc": "2026-08-22T11:45:06.019792+00:00",
+    "port": 5000,
+    "command": "MEASURE_GREENLEE -get_measurement",
+    "requested_sampling": {
+      "measurements_count": 10,
+      "total_duration_seconds": 4.5,
+      "sampling_frequency_hz": 2.0
+    },
+    "resolved_sample_count": 10,
+    "resolved_interval_seconds": 0.5,
+    "planned_duration_seconds": 4.5,
+    "actual_duration_seconds": 4.517475,
+    "successful_measurements": 8,
+    "failed_measurements": 2,
+    "client_timeout_seconds": 1.0,
+    "client_retries": 0,
+    "error_simulation_enabled": true
+  },
+  "statistics": {
+    "mean_current_amps": 0.595448672749575,
+    "median_current_amps": 0.1662603555105,
+    "standard_deviation_amps": 1.2451170923801649,
+    "minimum_current_amps": 0.0638644216816,
+    "maximum_current_amps": 3.67069871622
+  },
+  "accuracy": null,
+  "samples": [
+    {
+      "index": 1,
+      "timestamp_utc": "2026-08-22T11:45:01.502342+00:00",
+      "elapsed_seconds": 2e-05,
+      "current_amps": 0.123077338465
+    },
+    {
+      "index": 2,
+      "timestamp_utc": "2026-08-22T11:45:02.002403+00:00",
+      "elapsed_seconds": 0.500076,
+      "current_amps": 0.0638644216816
+    },
+    {
+      "index": 3,
+      "timestamp_utc": "2026-08-22T11:45:02.507463+00:00",
+      "elapsed_seconds": 1.005135,
+      "current_amps": 0.0787209121765
+    },
+    {
+      "index": 5,
+      "timestamp_utc": "2026-08-22T11:45:03.502646+00:00",
+      "elapsed_seconds": 2.000319,
+      "current_amps": 0.272085815237
+    },
+    {
+      "index": 6,
+      "timestamp_utc": "2026-08-22T11:45:04.002716+00:00",
+      "elapsed_seconds": 2.500385,
+      "current_amps": 0.248958531858
+    },
+    {
+      "index": 8,
+      "timestamp_utc": "2026-08-22T11:45:05.539770+00:00",
+      "elapsed_seconds": 4.037447,
+      "current_amps": 0.209443372556
+    },
+    {
+      "index": 9,
+      "timestamp_utc": "2026-08-22T11:45:05.540767+00:00",
+      "elapsed_seconds": 4.038445,
+      "current_amps": 0.0967402738025
+    },
+    {
+      "index": 10,
+      "timestamp_utc": "2026-08-22T11:45:06.002714+00:00",
+      "elapsed_seconds": 4.500388,
+      "current_amps": 3.67069871622
+    }
+  ],
+  "errors": [
+    {
+      "index": 4,
+      "timestamp_utc": "2026-08-22T11:45:03.002805+00:00",
+      "elapsed_seconds": 1.500478,
+      "error": "simulated device failure",
+      "error_type": "RuntimeError"
+    },
+    {
+      "index": 7,
+      "timestamp_utc": "2026-08-22T11:45:04.502659+00:00",
+      "elapsed_seconds": 3.000333,
+      "error": "Timed out waiting for ammeter on 127.0.0.1:5000",
+      "error_type": "TimeoutError"
+    }
+  ]
+}

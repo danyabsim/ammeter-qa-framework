@@ -1,0 +1,20 @@
+# Python caches / build artifacts
+__pycache__/
+*.py[cod]
+*.log
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / editor metadata
+.idea/
+.vscode/
+
+# Git metadata should never be copied into a nested/submission artifact
+.git/
+
+# Runtime-generated QA output (curated examples live in sample_results/)
+results/

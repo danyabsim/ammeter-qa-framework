@@ -1,0 +1,102 @@
+{
+  "test_id": "20260822T114524_466542Z_entes_bc243c7d",
+  "ammeter_type": "entes",
+  "status": "completed",
+  "metadata": {
+    "started_at_utc": "2026-08-22T11:45:24.467341+00:00",
+    "finished_at_utc": "2026-08-22T11:45:28.969031+00:00",
+    "port": 5001,
+    "command": "MEASURE_ENTES -get_data",
+    "requested_sampling": {
+      "measurements_count": 10,
+      "total_duration_seconds": 4.5,
+      "sampling_frequency_hz": 2.0
+    },
+    "resolved_sample_count": 10,
+    "resolved_interval_seconds": 0.5,
+    "planned_duration_seconds": 4.5,
+    "actual_duration_seconds": 4.501695,
+    "successful_measurements": 10,
+    "failed_measurements": 0,
+    "client_timeout_seconds": 1.0,
+    "client_retries": 0,
+    "error_simulation_enabled": false
+  },
+  "statistics": {
+    "mean_current_amps": 4.904339785729,
+    "median_current_amps": 4.87761345717,
+    "standard_deviation_amps": 0.12024152742466256,
+    "minimum_current_amps": 4.69315125435,
+    "maximum_current_amps": 5.09438613061
+  },
+  "accuracy": {
+    "reference_current_amps": 5.0,
+    "bias_amps": -0.09566021427099987,
+    "mean_absolute_error_amps": 0.12817566720499993,
+    "rmse_amps": 0.14887276117560222,
+    "mean_absolute_percentage_error_percent": 2.563513344099998
+  },
+  "samples": [
+    {
+      "index": 1,
+      "timestamp_utc": "2026-08-22T11:45:24.467347+00:00",
+      "elapsed_seconds": 9e-06,
+      "current_amps": 4.69315125435
+    },
+    {
+      "index": 2,
+      "timestamp_utc": "2026-08-22T11:45:24.967738+00:00",
+      "elapsed_seconds": 0.500379,
+      "current_amps": 4.85997603993
+    },
+    {
+      "index": 3,
+      "timestamp_utc": "2026-08-22T11:45:25.467571+00:00",
+      "elapsed_seconds": 1.000227,
+      "current_amps": 4.88173264355
+    },
+    {
+      "index": 4,
+      "timestamp_utc": "2026-08-22T11:45:25.967761+00:00",
+      "elapsed_seconds": 1.500415,
+      "current_amps": 4.98228818844
+    },
+    {
+      "index": 5,
+      "timestamp_utc": "2026-08-22T11:45:26.467603+00:00",
+      "elapsed_seconds": 2.000208,
+      "current_amps": 5.09438613061
+    },
+    {
+      "index": 6,
+      "timestamp_utc": "2026-08-22T11:45:26.967958+00:00",
+      "elapsed_seconds": 2.500613,
+      "current_amps": 4.8705402807
+    },
+    {
+      "index": 7,
+      "timestamp_utc": "2026-08-22T11:45:27.467909+00:00",
+      "elapsed_seconds": 3.000564,
+      "current_amps": 4.92284082656
+    },
+    {
+      "index": 8,
+      "timestamp_utc": "2026-08-22T11:45:27.967709+00:00",
+      "elapsed_seconds": 3.500365,
+      "current_amps": 4.7967970883
+    },
+    {
+      "index": 9,
+      "timestamp_utc": "2026-08-22T11:45:28.467841+00:00",
+      "elapsed_seconds": 4.000497,
+      "current_amps": 5.06819113406
+    },
+    {
+      "index": 10,
+      "timestamp_utc": "2026-08-22T11:45:28.967532+00:00",
+      "elapsed_seconds": 4.500188,
+      "current_amps": 4.87349427079
+    }
+  ],
+  "errors": []
+}
